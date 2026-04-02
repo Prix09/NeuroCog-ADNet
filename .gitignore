@@ -1,0 +1,13 @@
+# Ignore data and models to prevent uploading large files to github
+data/
+models/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv
